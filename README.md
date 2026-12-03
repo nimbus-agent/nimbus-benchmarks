@@ -1,12 +1,15 @@
 # Nimbus Benchmarks
 
+> [!IMPORTANT]
+> **Archived on 2026-12-03.** The dashboards described below were never published, and this repository is no longer maintained. The benchmark harness and its gates run in the [Nimbus](https://github.com/nimbus-agent/Nimbus) repository, which keeps the performance history on its `perf-data` branch.
+
 Public performance benchmarks and trend dashboards for the [**Nimbus**](https://github.com/nimbus-agent/Nimbus) gateway.
 
-> **Status: dashboards in progress.** The benchmark harness and CI gates live and run in the main repo today; this repo is the public home for the published trend data and dashboards, which are being wired up. See [methodology.md](./methodology.md) for what is measured and how regressions are judged.
+See [methodology.md](./methodology.md) for what is measured and how regressions are judged.
 
 ## What this is
 
-Nimbus is a local-first AI agent whose gateway does real work on the hot path: indexing, hybrid search (BM25 + vector), embedding, and multi-step tool execution. Performance is tracked continuously rather than spot-checked. The harness lives in the main repo under [`packages/gateway/src/perf`](https://github.com/nimbus-agent/Nimbus/tree/main/packages/gateway/src/perf); this repo publishes the resulting history so anyone can see the trend without running it.
+Nimbus is a local-first AI agent whose gateway does real work on the hot path: indexing, hybrid search (BM25 + vector), embedding, and multi-step tool execution. Performance is tracked continuously rather than spot-checked. The harness lives in the main repo under [`packages/gateway/src/perf`](https://github.com/nimbus-agent/Nimbus/tree/main/packages/gateway/src/perf); the history it records is on that repository's `perf-data` branch, not here.
 
 ## How results are produced
 
