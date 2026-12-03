@@ -1,5 +1,8 @@
 # Nimbus Benchmarks
 
+> [!IMPORTANT]
+> **Archived on 2026-12-03.** The dashboards described below were never published, and this repository is no longer maintained. The benchmark harness and its gates run in the [Nimbus](https://github.com/nimbus-agent/Nimbus) repository, which keeps the performance history on its `perf-data` branch.
+
 Public performance benchmarks and trend dashboards for the [**Nimbus**](https://github.com/nimbus-agent/Nimbus) gateway.
 
 > **Status: dashboards in progress.** The benchmark harness and CI gates live and run in the main repo today; this repo is the public home for the published trend data and dashboards, which are being wired up. See [methodology.md](./methodology.md) for what is measured and how regressions are judged.
